@@ -1,0 +1,16 @@
+Parking Lot A is located near City Center.
+
+Working hours are 24/7.
+
+Parking costs:
+- $5 per hour
+- $20 per day
+
+Reservations are allowed for a maximum of 48 hours.
+
+Available services:
+- CCTV surveillance
+- EV charging
+- Security guards
+
+Parking supports cars, SUVs, and motorcycles.
